@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f4f0;
+  color: #222;
+  font-family: Inter, sans-serif;
+}
+
+.pagina {
+  width: min(100% - 32px, 680px);
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+figure {
+  margin: 24px 0;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.etiqueta {
+  color: #e74b36;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+figcaption {
+  margin-top: 12px;
+  color: #666;
+  font-size: 0.75rem;
+  font-style: italic;
+  text-align: center;
+}
