@@ -15,16 +15,12 @@ body {
   padding: 48px 0;
 }
 
-figure {
-  margin: 24px 0;
-}
-
-figure img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  border-radius: 16px;
+.etiqueta {
+  margin: 0 0 8px;
+  color: #e74b36;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
 }
 
 header h1 {
@@ -33,16 +29,20 @@ header h1 {
   line-height: 1.3;
 }
 
+figure {
+  margin: 24px 0;
+}
+
 header figure {
   margin: 20px 0 24px;
 }
 
-.etiqueta {
-  margin: 0 0 8px;
-  color: #e74b36;
-  font-size: 0.7rem;
-  font-weight: 600;
-  text-transform: uppercase;
+figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 16px;
 }
 
 figcaption {
@@ -98,6 +98,10 @@ figcaption {
   line-height: 1.45;
 }
 
+.bom-para {
+  margin-top: 12px;
+}
+
 .destino ul {
   margin: 0;
   padding-left: 14px;
@@ -107,10 +111,6 @@ figcaption {
 
 .destino li {
   color: #0876c9;
-}
-
-.bom-para {
-  margin-top: 12px;
 }
 
 .destino li.tag-casais {
@@ -123,4 +123,19 @@ figcaption {
 
 .destino li.tag-orcamento {
   color: #e95e10;
+}
+
+.conclusao {
+  margin: 24px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  font-size: 0.55rem;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.rodape {
+  margin-top: 32px;
+  font-size: 0.55rem;
+  text-align: center;
 }
