@@ -97,3 +97,30 @@ figcaption {
   font-size: 0.55rem;
   line-height: 1.45;
 }
+
+.destino ul {
+  margin: 0;
+  padding-left: 14px;
+  font-size: 0.55rem;
+  line-height: 1.45;
+}
+
+.destino li {
+  color: #0876c9;
+}
+
+.bom-para {
+  margin-top: 12px;
+}
+
+.destino li.tag-casais {
+  color: #591b98;
+}
+
+.destino li.tag-familias {
+  color: #e5245e;
+}
+
+.destino li.tag-orcamento {
+  color: #e95e10;
+}
